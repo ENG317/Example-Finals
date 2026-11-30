@@ -1,0 +1,533 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Figtree', sans-serif;
+}
+
+.skip-to-link{
+    display: none;
+}
+
+/*typography*/
+:root {
+    font-size: 16px;
+}
+
+h2 {
+    font-family: 'Figtree', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+li, a {
+    font-family: 'Figtree', sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+#title-page {
+    color: white;
+}
+/*end typography*/
+
+header {
+    font-family: 'Figtree', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 30px 10%;
+}
+    /* navigation */
+    nav {
+        order: 1;
+    }
+
+    ul {
+        list-style: none;
+        border-radius: 15px;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li {
+        display: inline-block;
+        position: relative;
+        border-radius: 15px;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li a {
+        display: block;
+        padding: 15px;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li ul.dropdown li {
+        display: block;
+        cursor: pointer;
+        text-align: center;
+    }
+
+    ul li ul.dropdown {
+        background: black;
+        position: absolute;
+        display: none;
+        cursor: pointer;
+        text-align: center;
+    }
+
+    ul li a:hover {
+        border: 1px solid lightgrey;
+        transition: all 0.3s ease 0s;    
+        cursor: pointer;
+        text-align: center;
+        border-radius: 15px;
+        width: auto;
+    }
+
+    ul li:hover ul.dropdown {
+        display: block;
+        transition: all 0.3s ease 0s;
+        cursor: pointer;
+        text-align: center;
+        border-radius: 15px;
+        color: black;
+    }
+
+    .cta {
+        order: 2;
+    }
+/* end nav*/
+
+.gradient {
+    background: linear-gradient(-45deg,  #0d8473, #5ab2e9, #bf0d4c);
+    background-size: 400% 400%;
+    animation: gradient-bg 20s ease infinite;
+}
+  
+@keyframes gradient-bg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* text container */
+main {
+    display: grid;
+    grid-gap: 35px;
+    margin: auto;
+    grid-template-rows: auto;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    height: 88%;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.col {
+    flex: 1 0;
+    padding: 20px;
+    justify-content: center;
+    /* border: 3px solid green; */
+}
+
+#silhouette {
+    color: black;
+    font-size: 6.5rem;
+    text-align: center;
+    font-family: 'DM Serif Display', serif;
+    letter-spacing: 0.1em;
+    /* border: 3px solid green; */
+}
+
+#welcome {
+    color: black;
+    font-size: 1.25rem;
+    text-align: center;
+    line-height: 1.5;
+    display: inline-block;
+    vertical-align: middle;
+    width: 400px;
+}
+
+.fishing-cat {
+    margin: 20px;
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+#abouttext {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 3px solid green; */
+}
+
+.contenttype {
+    color: black;
+    font-size: 4rem;
+    text-align: center;
+    font-family: 'DM Serif Display', serif;
+    letter-spacing: 0.1em;
+}
+
+.flyers-frontback {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.flyer-card {
+    justify-content: center;
+    height: 850px;
+    width: 1200px;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.flyer-card-onepage {
+    justify-content: center;
+    height: 850px;
+    width: 1200px;
+    margin: auto;
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.flyers-onepage {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.card-textbox {
+    margin: auto;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #eee;
+    border-radius: 15px;
+    height: 100px;
+}
+
+.card-textbox h2 {
+    font-size: 40px;
+    font-family: 'DM Serif Display', serif;
+}
+
+.card-textbox p {
+    margin: auto;
+    text-align: center;
+}
+
+/* social media*/
+#silhouetteinsta {
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    margin: 20px 50px; 
+    text-decoration: none;
+    border-radius: 15px; 
+    font-family: 'Figtree', sans-serif;
+    width: 200px;
+}
+
+#silhouetteinsta:hover {
+    background: linear-gradient(-45deg,  #0d8473, #5ab2e9, #bf0d4c);
+    background-size: 400% 400%;
+    animation: gradient-bg 20s ease infinite;
+}
+
+#social {
+    color: black;
+    font-size: 1.25rem;
+    text-align: center;
+    line-height: 1.5;
+    display: inline-block;
+    vertical-align: middle;
+    width: 600px;
+}
+
+/* slider stuff*/
+.slider-container {
+    padding: 24px;
+    width: 645px;
+    height: auto;
+    margin: auto;
+}
+
+.slider {
+    display: flex;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    overflow-x: scroll;
+    overflow-y: hidden;
+}
+
+.slider>div {
+    height: auto;
+    border-right: 5px solid white;
+    scroll-snap-align: start;
+    margin: auto;
+    min-width: 600px;
+}
+
+/*footer*/ 
+footer {
+    background-color: whitesmoke;
+    height: 60px;
+    padding: 30px 10%;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contactlink {
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 15px; 
+    font-family: 'Figtree', sans-serif;
+}
+
+.contactlink:hover {
+    border: 1px solid white;
+    transition: all 0.3s ease 0s;    
+    cursor: pointer;
+    text-align: center;
+    border-radius: 15px;
+    width: auto;
+}
+
+.footer-links {
+    list-style: none;
+    text-align: center;
+    width: auto;
+    position: relative;
+}
+
+.footer-link-li {
+    display: inline-block;
+    position: relative;  
+}
+
+.footericonlink {
+    display: block;
+    text-decoration: none;
+}
+
+
+/* media queries */
+@media screen and (min-width: 375px) and (max-width: 768px) {
+    header{
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        width: 100vw;
+    }
+    main {
+        grid-template-columns: auto;
+        margin: 10px;
+    }
+    .fishing-cat{
+        width: 250px;
+        height: auto;
+    }
+    .row {
+        display: flex;
+        flex-direction: column;
+        align-items: baseline;
+        margin-top: 5px;
+    }
+    #silhouette {
+        font-size: 60px;
+    }
+    #welcome {
+        font-size: 1rem;
+        width: 300px;
+    }
+    .card-textbox {
+        height: auto;
+        padding: 15px;
+        margin: auto;
+        width: 350px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .sidebyside {
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+        margin-bottom: 15px; 
+    }
+    .flyer-card-onepage {
+        display: flex;
+        flex-direction: column; 
+        align-items: start;
+        height: auto;
+    }
+    .flyers-onepage img {
+        width: 350px;
+        height: auto;
+    }
+    .card-textbox h2 {
+        text-align: center;
+        line-height: 40px;
+    }
+    .card-textbox p {
+        width: 300px;
+        margin: 15px;
+    }
+    .contenttype {
+        font-size: 60px;
+        width: 200px;
+        line-height: 60px;
+        margin-left: 70px;
+    }
+    #socialmedia {
+        font-size: 60px;
+        width: 200px;
+        line-height: 60px;
+        margin: auto;
+        padding: 10px;
+    }
+    #social {
+        font-size: 1rem;
+        width: 300px;
+    }
+    .slider-container {
+        width: 350px;
+        height: auto;
+        padding: 10px;
+    }
+    .slider-container img {
+        width: 300px;
+        height: auto;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1080px){
+    header{
+        flex-direction: column;
+        height: auto;
+        width: 100vw;
+    }
+    main {
+        grid-template-columns: auto;
+        margin: 10px;
+    }
+    .fishing-cat{
+        width: 250px;
+        height: auto;
+    }
+    .row {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-top: 5px;
+    }
+    #silhouette {
+        font-size: 60px;
+    }
+    #welcome {
+        font-size: 1rem;
+        width: 300px;
+    }
+    .card-textbox {
+        height: auto;
+        padding: 15px;
+        margin: auto;
+        width: 350px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .sidebyside {
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+        margin-bottom: 15px; 
+    }
+    .flyer-card-onepage {
+        display: flex;
+        flex-direction: row; 
+        height: auto;
+        width: 175px;
+    }
+    .flyers-onepage img {
+        width: 350px;
+        height: auto;
+    }
+    .card-textbox h2 {
+        text-align: center;
+        line-height: 40px;
+    }
+    .card-textbox p {
+        width: 300px;
+        margin: 15px;
+    }
+    .contenttype {
+        font-size: 60px;
+        width: 200px;
+        line-height: 60px;
+        margin-left: 300px;
+    }
+    #socialmedia {
+        font-size: 60px;
+        width: 200px;
+        line-height: 60px;
+        margin: auto;
+        padding: 10px;
+    }
+    #social {
+        font-size: 1rem;
+        width: 300px;
+    }
+    .slider-container {
+        width: 350px;
+        height: auto;
+        padding: 10px;
+    }
+    .slider-container img {
+        width: 300px;
+        height: auto;
+    }
+}
+  
+@media screen and (min-width: 1080px) {
+    section {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+      }
+}

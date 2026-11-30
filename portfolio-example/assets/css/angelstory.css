@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Figtree', sans-serif;
+    color: black;
+}
+
+.skip-to-link{
+    display: none;
+}
+
+/*typography*/
+:root {
+    font-size: 16px;
+}
+
+h2 {
+    font-family: 'Figtree', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+li, a {
+    font-family: 'Figtree', sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+#title-page {
+    color: white;
+}
+/*end typography*/
+
+/* ADDED A MEDIA SECTION */
+/* A good default to set */
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+/* Moved here due to general application */
+.object_fit {
+    /* needed importants due to width/height on image elements */
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    font-family: 'Figtree', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 30px 10%;
+    width: 100vw;
+    min-width: none;
+}
+    /* navigation */
+    nav {
+        order: 1;
+    }
+
+    ul {
+        list-style: none;
+        border-radius: 15px;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li {
+        display: inline-block;
+        position: relative;
+        border-radius: 15px;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li a {
+        display: block;
+        padding: 15px;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li ul.dropdown li {
+        display: block;
+        cursor: pointer;
+        text-align: center;
+    }
+
+    ul li ul.dropdown {
+        background: black;
+        position: absolute;
+        display: none;
+        cursor: pointer;
+        text-align: center;
+    }
+
+    ul li a:hover {
+        border: 1px solid lightgrey;
+        transition: all 0.3s ease 0s;    
+        cursor: pointer;
+        text-align: center;
+        border-radius: 15px;
+        width: auto;
+    }
+
+    ul li:hover ul.dropdown {
+        display: block;
+        transition: all 0.3s ease 0s;
+        cursor: pointer;
+        text-align: center;
+        border-radius: 15px;
+        color: black;
+    }
+
+    .cta {
+        order: 2;
+    }
+
+/* end nav*/
+
+.gradient {
+    background: linear-gradient(-45deg,  #0d8473, #5ab2e9, #bf0d4c);
+    background-size: 400% 400%;
+    animation: gradient-bg 20s ease infinite;
+}
+  
+@keyframes gradient-bg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* main text typography*/
+h1 {
+    color: black;
+    font-size: 6rem;
+    text-align: center;
+    font-family: 'DM Serif Display', serif;
+    /* border: 3px solid green; */
+}
+
+hr.solid {
+    border-top: 2px solid black;
+    width: 1050px;
+    margin: auto;
+}
+
+main {
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+}
+
+.review {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 250px;
+    margin-right: 250px;
+    text-align: center;
+}
+
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    line-height: 1.5;
+}
+
+.divider {
+    text-align: center;
+}
+
+
+/* footer */
+footer {
+    background-color: whitesmoke;
+    height: 65px;
+    padding: 30px 10%;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contactlink {
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 15px; 
+    font-family: 'Figtree', sans-serif;
+}
+
+.contactlink:hover {
+    border: 1px solid white;
+    transition: all 0.3s ease 0s;    
+    cursor: pointer;
+    text-align: center;
+    border-radius: 15px;
+    width: auto;
+}
+
+.footer-links {
+    list-style: none;
+    text-align: center;
+    width: auto;
+    position: relative;
+}
+
+.footer-link-li img{
+    display: inline-block;
+    position: relative; 
+    width: 20px;
+    height: 20px; 
+}
+
+.footericonlink {
+    display: block;
+    text-decoration: none;
+}
+
+/* media queries */
+@media screen and (max-width: 375px) {
+    header{
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        width: 100vw;
+    }
+    #title-page{
+        justify-content: center;
+    }
+    .row {
+        flex-direction: column;
+    }
+    #hello {
+        font-size: 100px;
+    }
+    #welcome {
+        font-size: 1rem;
+        width: 200px;
+    }
+    main {
+        grid-template-columns: 1fr;
+        margin: 10px;
+    }
+    .flex-row {
+        flex-direction: column;
+        width: 350px;
+        height: 650px;
+    }
+    .flex-row img {
+        height: 450px;
+        width: 350px;
+    }
+    .object-fit {
+        flex: 2 0;
+    }
+    .card-textbox {
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    header{
+        flex-direction: column;
+        height: auto;
+        width: 100vw;
+    }
+    .row {
+        flex-direction: column;
+    }
+    main {
+        grid-template-columns: 1fr;
+        margin: 10px;
+    }
+    .card-textbox {
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+}
+  
+@media screen and (max-width: 1080px) {
+    section {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+}

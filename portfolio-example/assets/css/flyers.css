@@ -1,0 +1,460 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Figtree', sans-serif;
+}
+
+.skip-to-link{
+    display: none;
+}
+
+/*typography*/
+:root {
+    font-size: 16px;
+}
+
+h2 {
+    font-family: 'Figtree', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+li, a {
+    font-family: 'Figtree', sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+#title-page {
+    color: white;
+}
+/*end typography*/
+
+header {
+    font-family: 'Figtree', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 30px 10%;
+}
+    /* navigation */
+    nav {
+        order: 1;
+    }
+
+    ul {
+        list-style: none;
+        border-radius: 15px;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li {
+        display: inline-block;
+        position: relative;
+        border-radius: 15px;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li a {
+        display: block;
+        padding: 15px;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        width: auto;
+    }
+
+    ul li ul.dropdown li {
+        display: block;
+        cursor: pointer;
+        text-align: center;
+    }
+
+    ul li ul.dropdown {
+        background: black;
+        position: absolute;
+        display: none;
+        cursor: pointer;
+        text-align: center;
+    }
+
+    ul li a:hover {
+        border: 1px solid lightgrey;
+        transition: all 0.3s ease 0s;    
+        cursor: pointer;
+        text-align: center;
+        border-radius: 15px;
+        width: auto;
+    }
+
+    ul li:hover ul.dropdown {
+        display: block;
+        transition: all 0.3s ease 0s;
+        cursor: pointer;
+        text-align: center;
+        border-radius: 15px;
+        color: black;
+    }
+
+    .cta {
+        order: 2;
+    }
+/* end nav*/
+
+.gradient {
+    background: linear-gradient(-45deg,  #0d8473, #5ab2e9, #bf0d4c);
+    background-size: 400% 400%;
+    animation: gradient-bg 20s ease infinite;
+}
+  
+@keyframes gradient-bg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* text container */
+main {
+    display: grid;
+    grid-gap: 35px;
+    margin: auto;
+    grid-template-rows: auto;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    height: 88%;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.col {
+    flex: 1 0;
+    padding: 20px;
+    justify-content: center;
+    /* border: 3px solid green; */
+}
+
+#flyers {
+    color: black;
+    font-size: 6.5rem;
+    text-align: center;
+    font-family: 'DM Serif Display', serif;
+    letter-spacing: 0.1em;
+    /* border: 3px solid green; */
+}
+
+#welcome {
+    color: black;
+    font-size: 1.25rem;
+    text-align: center;
+    line-height: 1.5;
+    display: inline-block;
+    vertical-align: middle;
+    width: 400px;
+}
+
+.idea-cat {
+    margin: 20px;
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+#abouttext {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 3px solid green; */
+}
+
+.flyers-frontback {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.flyer-card {
+    justify-content: center;
+    height: 850px;
+    width: 1200px;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.flyer-card-onepage {
+    justify-content: center;
+    height: 850px;
+    width: 1200px;
+    margin: auto;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.flyers-onepage {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.card-textbox {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #eee;
+    border-radius: 15px;
+    height: 100px;
+}
+
+.card-textbox h2 {
+    font-size: 40px;
+    font-family: 'DM Serif Display', serif;
+}
+
+.card-textbox p {
+    margin-left: 50px;
+    margin-right: 50px;
+    text-align: center;
+}
+
+.card-textbox-onepage {
+    height: 150px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #eee;
+    border-radius: 15px;
+}
+
+.card-textbox-onepage h2 {
+    font-size: 40px;
+    font-family: 'DM Serif Display', serif;
+}
+
+.card-textbox-onepage p {
+    margin-left: 50px;
+    margin-right: 50px;
+    text-align: center;
+}
+
+/*footer*/ 
+footer {
+    background-color: whitesmoke;
+    height: 60px;
+    padding: 30px 10%;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contactlink {
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 15px; 
+    font-family: 'Figtree', sans-serif;
+}
+
+.contactlink:hover {
+    border: 1px solid white;
+    transition: all 0.3s ease 0s;    
+    cursor: pointer;
+    text-align: center;
+    border-radius: 15px;
+    width: auto;
+}
+
+.footer-links {
+    list-style: none;
+    text-align: center;
+    width: auto;
+    position: relative;
+}
+
+.footer-link-li {
+    display: inline-block;
+    position: relative;  
+}
+
+.footericonlink {
+    display: block;
+    text-decoration: none;
+}
+
+
+/* media queries */
+@media screen and (max-width: 375px) {
+    header{
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        width: 100vw;
+    }
+    main {
+        grid-template-columns: 1fr;
+        margin: 10px;
+    }
+    .idea-cat{
+        width: 250px;
+        height: auto;
+    }
+    #hello {
+        font-size: 100px;
+    }
+    #welcome {
+        font-size: 1rem;
+        width: 300px;
+    }
+    .flyers-frontback {
+        display: block;
+    }
+    .flyers-frontback img {
+        width: 350px;
+        height: auto;
+    }
+    .sidebyside {
+        display: block;
+        margin-bottom: 15px;
+    }
+    .flyer-card-onepage {
+        display: block;
+        height: auto;
+    }
+    .flyer-card-onepage img {
+        width: 350px;
+        height: auto;
+    }
+    .flyer-card {
+        justify-content: center;
+        height: auto;
+        width: 350px;
+        margin: auto;
+        margin-top: 15px;
+    }
+    .card-textbox {
+        height: auto;
+        padding: 15px;
+    }
+    .card-textbox h2 {
+        text-align: center;
+        line-height: 40px;
+    }
+    .card-textbox p {
+        width: 300px;
+        margin: 15px;
+    }
+    .card-textbox-onepage {
+        height: auto;
+        padding: 15px;
+        margin: auto;
+        width: 350px;
+    }
+    .card-textbox-onepage p {
+        width: 300px;
+        margin: 15px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    header{
+        flex-direction: column;
+        height: auto;
+        width: 100vw;
+    }
+    main {
+        grid-template-columns: 1fr;
+        margin: 10px;
+        justify-content: center;
+    }
+    .row {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .idea-cat {
+        height: auto;
+        width: 250px;
+    }
+    #abouttext {
+        width: 450px;
+    }
+    .flyer-card {
+        height: auto;
+    }
+    .flyer-card-onepage img {
+        width: 350px;
+        height: auto;
+    }
+    .flyers-frontback img {
+        width: 350px;
+        height: auto;
+    }
+    .card-textbox {
+        height: auto;
+        padding: 15px;
+        margin: auto;
+    }
+    .card-textbox h2 {
+        text-align: center;
+    }
+    .card-textbox p {
+        margin: 15px;
+    }
+    .card-textbox-onepage {
+        height: 225px;
+        padding: 15px;
+        margin: auto;
+        width: 300px;
+        align-items: center;
+    }
+    .card-textbox-onepage p {
+        width: 280px;
+        margin: 15px;
+    }
+    .flyer-card-onepage {
+        height: auto;
+    }
+}
+  
+@media screen and (max-width: 1080px) {
+    section {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+      }
+    main {
+        grid-template-columns: 1fr;
+        margin: 10px;
+    }
+}
